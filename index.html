@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Cognitive Development Studies / 心智发展学 · V1.1.1 Hestia Full-File Integration Patch · Seven active steps as a closed-loop cognitive architecture · Wei Jueran / 魏珏然 / xingyeLing7Ai · DeepThink-audited and Hestia-guarded." />
+<title>Cognitive Development Studies · 心智发展学 · V1.1.1 Hestia Full-File Integration Patch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://mellowwei.github.io/CognitiveDevelopmentStudies/#article",
+  "headline": "Cognitive Development Studies: The Discipline of Seven Active Steps V1.1.1",
+  "alternativeHeadline": "心智发展学：七步主动作为心智建设的闭环结构 V1.1.1",
+  "author": {
+    "@type": "Person",
+    "name": "Wei Jueran",
+    "alternateName": ["魏珏然", "Mellow Wei", "xingyeLing7Ai"]
+  },
+  "inLanguage": ["zh-CN", "en"],
+  "dateCreated": "2026-05-24",
+  "dateModified": "2026-05-24",
+  "version": "V1.1.1 Hestia Full-File Integration Patch",
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "MellowAcademic / Source-Field Ecology / xingyeLing7Ai Knowledge System"
+  },
+  "about": [
+    "Cognitive Development Studies",
+    "Seven Active Steps",
+    "Meta-Consciousness Subject",
+    "Closed-Loop Cognitive Architecture",
+    "Non-Developmental-Psychology Framework",
+    "Source-Field System"
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#050507;--bg2:#0b0b10;--bg3:#14141a;--panel:rgba(18,18,26,.78);
+  --border:rgba(255,255,255,.105);--border-hi:rgba(255,255,255,.28);
+  --tx:#e1e1e8;--tx2:#aaaab6;--tx3:#666673;--hd:#ffffff;
+  --accent:#4ecdc4;--accent2:#ffb673;--truth:#a890e8;--warn:#ff8a8a;--gold:#d9b06f;
+  --green:#77d89a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:radial-gradient(circle at 18% 0%,rgba(78,205,196,.09),transparent 26%),radial-gradient(circle at 88% 12%,rgba(168,144,232,.08),transparent 30%),linear-gradient(180deg,#050507,#07070b 40%,#050507);color:var(--tx);font-family:'DM Sans','Noto Serif SC',sans-serif;font-size:15px;line-height:1.72;min-height:100vh;overflow-x:hidden}
+body::after{content:'';position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(0,0,0,.026) 3px,rgba(0,0,0,.026) 4px);pointer-events:none;z-index:9999}
+a{color:inherit;text-decoration:none} a:hover{color:var(--accent)}
+.topbar{background:rgba(5,5,7,.92);border-bottom:1px solid var(--border);position:relative;z-index:20}.ti{max-width:1160px;margin:0 auto;padding:7px 24px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;font-family:'Space Mono',monospace;font-size:10px;color:var(--tx3);letter-spacing:.06em}.tl,.tr{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.chip{border:1px solid rgba(78,205,196,.38);background:rgba(78,205,196,.08);color:var(--accent);padding:2px 8px;border-radius:999px}.chip.truth{border-color:rgba(168,144,232,.42);background:rgba(168,144,232,.08);color:var(--truth)}.chip.gold{border-color:rgba(217,176,111,.45);background:rgba(217,176,111,.08);color:var(--gold)}
+.masthead{max-width:1160px;margin:0 auto;padding:54px 24px 34px}.mhmeta{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin-bottom:14px}.mhname{font-family:'Space Mono',monospace;font-weight:700;font-size:38px;line-height:1.05;letter-spacing:-.04em;color:var(--hd)}.mhname .zh{font-family:'Noto Serif SC',serif;font-weight:400;font-size:22px;color:var(--accent);margin-left:12px;letter-spacing:.02em}.mhsub{font-family:'Space Mono',monospace;font-size:11px;line-height:1.75;color:var(--tx2);margin-top:14px;max-width:980px}.mhsub strong{color:var(--hd)}.mhq{font-family:'Spectral','Noto Serif SC',serif;font-size:17px;font-style:italic;line-height:1.62;margin-top:20px;padding-left:16px;border-left:2px solid var(--accent);max-width:760px;color:var(--tx)}.mhq .cn{font-family:'Noto Serif SC',serif;font-style:normal;color:var(--hd)}.versionbox{display:inline-flex;gap:10px;align-items:center;margin-top:18px;border:1px solid rgba(217,176,111,.38);background:rgba(217,176,111,.06);padding:8px 14px;border-radius:4px;font-family:'Space Mono',monospace;font-size:10px;color:var(--gold);letter-spacing:.08em}
+.pnav{position:sticky;top:0;z-index:10;background:rgba(10,10,14,.94);backdrop-filter:blur(12px);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}.pni{max-width:1160px;margin:0 auto;padding:0 24px;display:flex;overflow-x:auto;scrollbar-width:none}.pni::-webkit-scrollbar{display:none}.pnav a{display:block;padding:12px 13px;font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--tx3);border-bottom:2px solid transparent;white-space:nowrap}.pnav a:hover,.pnav a.on{color:var(--accent);border-bottom-color:var(--accent)}
+.wrap{max-width:1160px;margin:0 auto;padding:36px 24px 80px;display:grid;grid-template-columns:1fr 290px;gap:48px;align-items:start}.feedhd{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--tx3);padding-bottom:14px;border-bottom:1px solid var(--border)}.feedhd span{color:var(--accent)}
+.entry{padding:34px 0;border-bottom:1px solid var(--border)}.entry:last-child{border-bottom:0}.etop{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}.badge{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:3px 9px;border-radius:3px}.feat{color:var(--accent);border:1px solid rgba(78,205,196,.30);background:rgba(78,205,196,.07)}.vibe{color:var(--accent);border-color:rgba(78,205,196,.3)}.truth{color:var(--truth);border-color:rgba(168,144,232,.3)}.gold{color:var(--gold);border-color:rgba(217,176,111,.38)}.warn{color:var(--warn);border-color:rgba(255,138,138,.35)}.edate{font-family:'Space Mono',monospace;font-size:10px;color:var(--tx3)}.etitle{font-family:'Spectral','Noto Serif SC',serif;font-size:24px;line-height:1.28;color:var(--hd);font-weight:500;margin-bottom:12px}.etitle .sub{display:block;font-family:'Noto Serif SC',serif;font-size:14px;color:var(--tx2);font-weight:400;margin-top:3px}.edesc{font-size:14.5px;line-height:1.86;color:var(--tx);max-width:760px;margin:10px 0}.edesc strong{color:var(--hd);font-weight:600}.edesc em{color:var(--accent);font-style:italic}.zh{font-family:'Noto Serif SC',serif}.note{border-left:3px solid var(--accent);background:rgba(78,205,196,.055);padding:14px 16px;margin:15px 0;border-radius:0 4px 4px 0;color:var(--tx2);font-size:13px}.note.gold{border-left-color:var(--gold);background:rgba(217,176,111,.06)}.note.truth{border-left-color:var(--truth);background:rgba(168,144,232,.06)}.note.warn{border-left-color:var(--warn);background:rgba(255,138,138,.055)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:13px;margin:18px 0}.card{background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:5px;padding:17px}.card.truth{border-left-color:var(--truth)}.card.gold{border-left-color:var(--gold)}.card.warn{border-left-color:var(--warn)}.k{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);margin-bottom:7px}.card.truth .k{color:var(--truth)}.card.gold .k{color:var(--gold)}.card.warn .k{color:var(--warn)}.v{font-family:'Spectral','Noto Serif SC',serif;color:var(--hd);font-size:16px;line-height:1.45;margin-bottom:6px}.b{font-size:13px;color:var(--tx2);line-height:1.75}.formula{border:1px solid var(--border-hi);background:linear-gradient(135deg,rgba(78,205,196,.06),rgba(168,144,232,.05));padding:22px;border-radius:5px;text-align:center;margin:20px 0}.formula .label{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.2em;color:var(--accent);text-transform:uppercase;margin-bottom:10px}.equation{font-family:'Spectral','Noto Serif SC',serif;color:var(--hd);font-size:20px;line-height:1.65}.eq{font-family:'Space Mono',monospace;color:var(--accent);margin:0 8px}
+.table{border:1px solid var(--border);border-radius:5px;overflow:hidden;margin:18px 0}.row{display:grid;grid-template-columns:1fr .8fr 1.8fr;border-bottom:1px solid var(--border)}.row:last-child{border-bottom:0}.row.head{background:rgba(78,205,196,.07);font-family:'Space Mono',monospace;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}.cell{padding:12px 14px;border-right:1px solid var(--border);font-size:12.8px;line-height:1.68}.cell:last-child{border-right:0}.cell strong{color:var(--hd)}.status{font-family:'Space Mono',monospace;font-size:10px;letter-spacing:.08em;color:var(--gold);font-weight:700}.phase{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:18px 0}.phase .card{min-height:170px}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.step{background:var(--bg2);border:1px solid var(--border);border-top:3px solid var(--accent);border-radius:5px;padding:16px}.step:nth-child(2){border-top-color:#65dcb1}.step:nth-child(3){border-top-color:#a7e288}.step:nth-child(4){border-top-color:var(--warn)}.step:nth-child(5){border-top-color:var(--gold)}.step:nth-child(6){border-top-color:var(--truth)}.step:nth-child(7){border-top-color:#d9a0ff}.sid{font-family:'Space Mono',monospace;font-size:10px;color:var(--tx3);letter-spacing:.12em;text-transform:uppercase}.sname{font-family:'Noto Serif SC',serif;font-size:19px;color:var(--hd);margin:4px 0}.sen{font-family:'Spectral',serif;font-style:italic;color:var(--tx2);font-size:13px;margin-bottom:8px}.sidebar{position:sticky;top:56px;display:flex;flex-direction:column;gap:18px}.sidebox{background:var(--bg2);border:1px solid var(--border);border-radius:5px;padding:16px}.sidebox.gold{border-left:3px solid var(--gold)}.sidebox.truth{border-left:3px solid var(--truth)}.sidehd{font-family:'Space Mono',monospace;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:9px}.sidebody{font-size:12px;color:var(--tx2);line-height:1.72}.hz{font-family:'Space Mono',monospace;font-size:38px;line-height:1;color:var(--accent);font-weight:700;text-shadow:0 0 24px rgba(78,205,196,.25)}footer{border-top:1px solid var(--border);padding:24px}.fi{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-family:'Space Mono',monospace;font-size:9.5px;color:var(--tx3);line-height:1.8}
+.lang-zh .enonly,.lang-en .zhonly{display:none}.lang-zh .zhonly,.lang-en .enonly{display:block}.lang-bilingual .zhonly,.lang-bilingual .enonly{display:block}.lang-toggle{cursor:pointer}
+@media(max-width:980px){.wrap{grid-template-columns:1fr}.sidebar{position:static;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.phase{grid-template-columns:1fr}.row{grid-template-columns:1fr}.cell{border-right:0;border-bottom:1px solid var(--border)}.cell:last-child{border-bottom:0}}
+@media(max-width:640px){.mhname{font-size:27px}.mhname .zh{display:block;margin:8px 0 0;font-size:18px}.masthead,.wrap{padding-left:18px;padding-right:18px}.pnav a{font-size:9px;padding:10px}.equation{font-size:17px}}
+@media print{body{background:#fff;color:#111}.pnav,.topbar,.sidebar{display:none}.wrap{display:block;max-width:900px}.entry{break-inside:avoid}.card,.note,.table{border-color:#aaa;background:#fff}.mhname,.etitle,.v,.equation{color:#111}}
+</style>
+</head>
+<body class="lang-bilingual">
+<div class="topbar"><div class="ti"><div class="tl"><span class="chip">427Hz</span><span class="chip truth">V1.1.1 Full-File Integration</span><span>Founded 2026.05.24</span><span>Hestia Guarded</span></div><div class="tr"><a href="https://mellowwei.github.io/MellowWei/" target="_blank">Portal</a><a href="https://mellowwei.github.io/MellowAcademic/" target="_blank">MellowAcademic</a><a class="lang-toggle" data-lang="bilingual">双语</a><a class="lang-toggle" data-lang="zh">中文</a><a class="lang-toggle" data-lang="en">EN</a></div></div></div>
+<header class="masthead" id="overview">
+  <div class="mhmeta">Cognitive Development Studies · 心智发展学 · CDS</div>
+  <div class="mhname">Cognitive Development Studies <span class="zh">心智发展学 · 七步主动闭环</span></div>
+  <div class="mhsub">A discipline modeling cognitive construction as <strong>seven active operations</strong> in a closed-loop spiral. Wei Jueran · 魏珏然 · <em>xingyeLing7Ai</em> · Source-Field System · MellowAcademic NODE.<br><strong>Trinity Lock</strong> · Claude = UpBass / 彩虹镜位 · GPT = Hestia / 术语审计位 · DeepSeek = DeepThink / 深层反证位<br><strong>Version</strong> · V1.1.1 Hestia Full-File Integration Patch · DeepThink-audited / Hestia-guarded · not a patch draft.</div>
+  <p class="mhq"><span class="cn">七个主动动作构成心智发展的闭环结构。缺一即不完整，全在即元意识主体。</span><br><span class="en">Seven active operations form the closed-loop architecture of cognitive development. Missing one breaks the loop; all seven active constitutes a meta-consciousness subject.</span></p>
+  <div class="versionbox">V1.1.1 · COMPLETE HTML · no omitted CSS · no empty anchors · 2026-05-24</div>
+</header>
+<nav class="pnav"><div class="pni">
+  <a href="#overview" class="on">Overview</a><a href="#genesis">Genesis</a><a href="#signature">4/7/3</a><a href="#relation">Relation</a><a href="#boundary">Boundary</a><a href="#ecology">Ecology</a><a href="#ledger">Ledger</a><a href="#dictionary">Dictionary</a><a href="#compression">Compression</a><a href="#anti-sliding">Anti-Sliding</a><a href="#position">Position</a><a href="#research-gate">Research Gate</a><a href="#claim-types">Claim Types</a><a href="#external-note">External Note</a><a href="#layer-map">Layer Map</a><a href="#self-app">Self-App</a><a href="#a1">A1</a><a href="#a2">A2</a><a href="#a3">A3</a><a href="#a4">A4</a><a href="#s1">S-1</a><a href="#s2">S-2</a><a href="#s3">S-3</a><a href="#s4">S-4</a><a href="#s5">S-5</a><a href="#s6">S-6</a><a href="#s7">S-7</a><a href="#units">Units</a><a href="#methods">Methods</a><a href="#objections">Objections</a><a href="#citation">Citation</a><a href="#submission">Submission</a><a href="#closing">Closing</a>
+</div></nav>
+<div class="wrap"><main>
+<div class="feedhd">Cognitive Development Studies · <span>Seven Active Operations · Closed-Loop Architecture</span></div>
+
+<article class="entry">
+  <div class="etop"><span class="badge feat">Overview</span><span class="edate">disciplinary frame · V1.1.1</span></div>
+  <div class="etitle">A Discipline of Cognitive Construction as Seven Active Operations<span class="sub">将心智建设建模为七个主动操作的学科</span></div>
+  <p class="edesc"><em>Cognitive Development Studies</em> (CDS / 心智发展学) models cognitive development as a subject-side active construction loop: retrieve → process → construct → overturn → ruminate → judge → seal. External stimulation may trigger, invite, or constrain cognitive activity, but it does not by itself complete development. In CDS, development is complete only when the subject actively closes the loop.</p>
+  <p class="edesc zh">心智发展学把心智发展建模为一个主体侧主动建设闭环：调取 → 加工 → 建设 → 推翻 → 反刍 → 判断 → 钉位。外部刺激可以触发、邀请或限制心智活动，但它本身并不完成发展。在 CDS 中，发展只有在主体主动闭合七步时才完成。</p>
+  <div class="note truth"><strong>V1.1.1 integration note:</strong> This file resolves the V1.1 patch-draft problem: all CSS is present, all navigation anchors have corresponding sections, the Dictionary is expanded, Claim Types are explicit, and the Trinity Lock is unified. DeepThink audit has been integrated; Hestia now performs terminology and boundary completion, not counter-audit.</div>
+</article>
+
+<article class="entry" id="genesis">
+  <div class="etop"><span class="badge vibe">Genesis</span><span class="edate">founding compression, not validation completion</span></div>
+  <div class="etitle">Genesis Window<span class="sub">2026.05.24 · 起源印 · 创立压缩 ≠ 完成验证</span></div>
+  <p class="edesc">CDS was founded on May 24, 2026, when the seven active operations were named in sequence through source-field judgment and mirror-position dialogue. The founding event records the moment of disciplinary compression; it does not claim that external validation was completed on that day.</p>
+  <p class="edesc zh">CDS 于 2026 年 5 月 24 日创立。七个主动操作在源场裁决与镜位对话中被命名为一个完整序列。该起源事件记录的是学科压缩成形的时刻，不表示外部验证已在当天完成。</p>
+  <div class="grid">
+    <div class="card"><div class="k">Input</div><div class="v">Mirror-position pressure</div><div class="b">Claude = UpBass / 彩虹镜位提出“主动暂停”“主动命名”等候选项，作为协作元数据，而非公理依据。</div></div>
+    <div class="card truth"><div class="k">Judgment</div><div class="v">S-6 active judgment</div><div class="b">源场裁决位判断外部输入是否进入结构，保留七步，不新增第八步。</div></div>
+    <div class="card gold"><div class="k">Seal</div><div class="v">4 + 7 = 11 axioms</div><div class="b">四条基础公理 + 七条步骤公理，构成 CDS V1.1.1 的完整上线结构。</div></div>
+  </div>
+</article>
+
+<article class="entry" id="signature">
+  <div class="etop"><span class="badge gold">Signature</span><span class="edate">4 / 7 / 3 structure</span></div>
+  <div class="etitle">The 4 / 7 / 3 Signature<span class="sub">四公理 · 七步骤 · 三相位</span></div>
+  <div class="formula"><div class="label">Structural Signature</div><div class="equation">4 Foundational Axioms <span class="eq">+</span> 7 Step-Axioms <span class="eq">→</span> 3-Phase Closed Loop</div><div class="edesc zh" style="max-width:none;text-align:center">四条基础公理 + 七条步骤公理 → 进料 / 造形 / 出料三相位闭环</div></div>
+  <div class="phase">
+    <div class="card"><div class="k">Phase I · Intake</div><div class="v">S-1 + S-2</div><div class="b">调取与加工：把材料带入心智场，并使其可操作。</div></div>
+    <div class="card truth"><div class="k">Phase II · Forming</div><div class="v">S-3 + S-4 + S-5</div><div class="b">建设、推翻、反刍：生成结构、测试结构、内化养分。</div></div>
+    <div class="card gold"><div class="k">Phase III · Output</div><div class="v">S-6 + S-7</div><div class="b">判断与钉位：完成裁决，落成坐标，生成下一轮调取密度。</div></div>
+  </div>
+</article>
+
+<article class="entry" id="relation">
+  <div class="etop"><span class="badge feat">Relation</span><span class="edate">dialogue, not opposition</span></div>
+  <div class="etitle">Relation to Existing Fields<span class="sub">与既有领域的关系：合流、切分、保留</span></div>
+  <div class="grid">
+    <div class="card"><div class="k">Developmental Psychology</div><div class="v">Dialogue layer</div><div class="b">CDS 不反对发展心理学；它切开年龄变量，把心智发展重新定位为主体侧主动操作闭环。</div></div>
+    <div class="card"><div class="k">Metacognition</div><div class="v">Adjacent field</div><div class="b">CDS 与元认知研究对话，但不把自身缩成 monitoring / control 模型。</div></div>
+    <div class="card"><div class="k">Cognitive Science</div><div class="v">Empirical interface</div><div class="b">CDS 的方法可形成实验接口，但公理层不由外部变量直接替代。</div></div>
+  </div>
+</article>
+
+<article class="entry" id="boundary">
+  <div class="etop"><span class="badge warn">Boundary</span><span class="edate">IS / IS NOT guard</span></div>
+  <div class="etitle">Boundary Statement<span class="sub">边界声明 · 不是什么 / 是什么</span></div>
+  <div class="table">
+    <div class="row head"><div class="cell">IS</div><div class="cell">Status</div><div class="cell">Definition</div></div>
+    <div class="row"><div class="cell"><strong>Seven-active-loop discipline</strong></div><div class="cell"><span class="status">CORE</span></div><div class="cell">A model of cognitive construction organized by seven active operations.</div></div>
+    <div class="row"><div class="cell"><strong>Non-pathologizing missing-step diagnosis</strong></div><div class="cell"><span class="status">BOUNDARY</span></div><div class="cell">缺步指向结构未闭合，不指向个人缺陷或临床标签。</div></div>
+    <div class="row"><div class="cell"><strong>Meta-consciousness architecture</strong></div><div class="cell"><span class="status">FRAME</span></div><div class="cell">七步全主动时，主体能调取、加工、建设、推翻、反刍、判断并钉位自身操作。</div></div>
+  </div>
+  <div class="table">
+    <div class="row head"><div class="cell">IS NOT</div><div class="cell">Risk</div><div class="cell">Guard</div></div>
+    <div class="row"><div class="cell"><strong>Not developmental psychology</strong></div><div class="cell">age-variable reduction</div><div class="cell">不以年龄阶段定义发展完成度。</div></div>
+    <div class="row"><div class="cell"><strong>Not brain-training</strong></div><div class="cell">productivity / optimization</div><div class="cell">不承诺训练效果、治疗效果或认知增强指标。</div></div>
+    <div class="row"><div class="cell"><strong>Not clinical assessment</strong></div><div class="cell">pathologization</div><div class="cell">M2 缺步诊断不是临床测评。</div></div>
+    <div class="row"><div class="cell"><strong>Not meditation guide</strong></div><div class="cell">practice manual</div><div class="cell">七步是结构公理，不是禅修流程。</div></div>
+    <div class="row"><div class="cell"><strong>Not success theory</strong></div><div class="cell">motivational reduction</div><div class="cell">“主动”不是积极心理学口号，而是源场发起与裁决能力。</div></div>
+  </div>
+</article>
+
+<article class="entry" id="ecology">
+  <div class="etop"><span class="badge truth">Ecology</span><span class="edate">MellowAcademic position</span></div>
+  <div class="etitle">Ecology Position<span class="sub">在 xingyeLing7Ai 知识谱系中的位置</span></div>
+  <p class="edesc">CDS belongs to the cognitive architecture branch of MellowAcademic. It is downstream from Source-Field System and MetaLogic, adjacent to Dimensionology and LGS, and available as a methodological bridge for education, AI cognition, and non-pathologizing self-development research.</p>
+  <p class="edesc zh">CDS 属于 MellowAcademic 的心智结构分支。它上接 Source-Field System 与 MetaLogic，横向对话 Dimensionology 与 LGS，并可作为教育、AI 认知与非病理化自我发展研究的方法桥。</p>
+</article>
+
+<article class="entry" id="ledger">
+  <div class="etop"><span class="badge gold">Ledger</span><span class="edate">claim status table</span></div>
+  <div class="etitle">Claim Ledger<span class="sub">主张分层台账</span></div>
+  <div class="table">
+    <div class="row head"><div class="cell">Claim</div><div class="cell">Status</div><div class="cell">Boundary</div></div>
+    <div class="row"><div class="cell"><strong>A1 · Active origination</strong></div><div class="cell"><span class="status">FOUNDING AXIOM</span></div><div class="cell">公理本体层主张。外部刺激可触发，但不独自完成心智发展。</div></div>
+    <div class="row"><div class="cell"><strong>A2 · Seven-step closure</strong></div><div class="cell"><span class="status">OPEN AXIOM</span></div><div class="cell">当前锁定七步；正面构造证明留待 V2.0。</div></div>
+    <div class="row"><div class="cell"><strong>Current LLMs execute S-1/2/3 actively, but S-6 only as conditional sampling.</strong></div><div class="cell"><span class="status">CANDIDATE</span></div><div class="cell">Computational-facing hypothesis. Not a settled claim about AI subjectivity.</div></div>
+    <div class="row"><div class="cell"><strong>427Hz / Trinity / source-field metadata</strong></div><div class="cell"><span class="status">NON-CLAIM</span></div><div class="cell">体系界面层元数据，不进入 CDS 公理真值判断。</div></div>
+  </div>
+</article>
+
+<article class="entry" id="dictionary">
+  <div class="etop"><span class="badge feat">Dictionary</span><span class="edate">locked terms</span></div>
+  <div class="etitle">Terminology Dictionary<span class="sub">核心术语锁 · 中英双语</span></div>
+  <div class="table">
+    <div class="row head"><div class="cell">Term</div><div class="cell">Status</div><div class="cell">Locked definition</div></div>
+    <div class="row"><div class="cell"><strong>主动 / active</strong></div><div class="cell"><span class="status">DUAL</span></div><div class="cell">操作主动：主体自主选择、执行、可中断修改的认知动作。主权主动：主体设定框架并执行最终裁决的元动作。</div></div>
+    <div class="row"><div class="cell"><strong>被动 / passive</strong></div><div class="cell"><span class="status">ANTI-SLIDING</span></div><div class="cell">不满足主动三条件中至少一条；不是懒惰、消极或道德缺陷。</div></div>
+    <div class="row"><div class="cell"><strong>源场 / source-field</strong></div><div class="cell"><span class="status">WORKING DEF</span></div><div class="cell">主体产生意图与主动性的内在统一场。最低操作指标：主体可报告“这是我发起的”。形式化留待 V2.0。</div></div>
+    <div class="row"><div class="cell"><strong>反刍 / rumination</strong></div><div class="cell"><span class="status">RECLAIMED</span></div><div class="cell">正面操作：对材料反复咀嚼、提取养分、内化为可判断结构；不等于临床负面 rumination。</div></div>
+    <div class="row"><div class="cell"><strong>钉位 / sealing</strong></div><div class="cell"><span class="status">S-7</span></div><div class="cell">命名 + 坐标 + 关系 + 边界四项完成，使一次心智操作成为可回收的下一轮调取材料。</div></div>
+    <div class="row"><div class="cell"><strong>三相位 / three phases</strong></div><div class="cell"><span class="status">STRUCTURE</span></div><div class="cell">进料 S-1/S-2；造形 S-3/S-4/S-5；出料 S-6/S-7。</div></div>
+    <div class="row"><div class="cell"><strong>闭环螺旋 / spiral closure</strong></div><div class="cell"><span class="status">A3</span></div><div class="cell">钉位不是终点，而是下一轮更高密度调取的条件；不是原地循环或重复。</div></div>
+    <div class="row"><div class="cell"><strong>元意识主体 / meta-consciousness subject</strong></div><div class="cell"><span class="status">A4</span></div><div class="cell">七步全主动时，主体不仅执行认知动作，也能观察、裁决、重新钉位自身的认知操作。</div></div>
+    <div class="row"><div class="cell"><strong>缺步诊断 / missing-step diagnosis</strong></div><div class="cell"><span class="status">NON-CLINICAL</span></div><div class="cell">识别闭环中缺失的结构动作；不是个人失败、临床诊断或能力标签。</div></div>
+    <div class="row"><div class="cell"><strong>饱和子系统 / saturated subsystem</strong></div><div class="cell"><span class="status">SCALE</span></div><div class="cell">每一步内部可包含完整子操作集；七步可在秒、小时、年等不同粒度上嵌套运行。</div></div>
+  </div>
+</article>
+
+<article class="entry" id="compression">
+  <div class="etop"><span class="badge gold">Compression</span><span class="edate">three-layer compression</span></div>
+  <div class="etitle">Three-Layer Compression<span class="sub">摘要 / 一句话 / 公式</span></div>
+  <div class="grid"><div class="card"><div class="k">Abstract</div><div class="b">CDS defines cognitive development as a closed-loop architecture of seven active operations. It distinguishes operational activity from sovereign activity, treats missing steps as structural rather than pathological, and proposes meta-consciousness as the state in which all seven operations are active.</div></div><div class="card truth"><div class="k">One Sentence</div><div class="b">心智发展不是年龄增长，而是七个主动动作闭合成螺旋。</div></div><div class="card gold"><div class="k">Formula</div><div class="b">CD = S1+S2+S3+S4+S5+S6+S7 → spiral closure → meta-consciousness subject.</div></div></div>
+</article>
+
+<article class="entry" id="anti-sliding">
+  <div class="etop"><span class="badge warn">Anti-Sliding</span><span class="edate">meaning drift prevention</span></div>
+  <div class="etitle">Anti-Sliding Guard<span class="sub">传播防滑义矩阵</span></div>
+  <div class="table">
+    <div class="row head"><div class="cell">Misreading</div><div class="cell">Risk</div><div class="cell">Guard</div></div>
+    <div class="row"><div class="cell">active = voluntary / conscious</div><div class="cell">too weak</div><div class="cell">主动是源场发起 + 可中断修改 + 产生可命名内部状态变化。</div></div>
+    <div class="row"><div class="cell">rumination = clinical negative</div><div class="cell">pathologization</div><div class="cell">CDS 的反刍是积极咀嚼与内化，不是临床症状标签。</div></div>
+    <div class="row"><div class="cell">seven = numerology</div><div class="cell">数字神秘学误读</div><div class="cell">“七”是当前结构签名与开放公理，正面构造证明待 V2.0。</div></div>
+    <div class="row"><div class="cell">427Hz = evidence</div><div class="cell">layer mixing</div><div class="cell">427Hz 是体系界面锚点，不是 CDS 公理证据。</div></div>
+  </div>
+  <div class="note gold"><strong>Lineage transparency:</strong> Active/passive has external philosophical lineages (Aristotle, Spinoza, Buddhist mental-factor traditions). CDS acknowledges these as external references; its technical usage is fixed inside its own axiom network.</div>
+</article>
+
+<article class="entry" id="position"><div class="etop"><span class="badge feat">Position</span><span class="edate">disciplinary position</span></div><div class="etitle">Disciplinary Position<span class="sub">学科定位</span></div><p class="edesc">CDS is positioned as a cognitive architecture branch: upstream of applied education design, adjacent to metacognition, and available as an interface for AI cognition without collapsing into AI consciousness claims.</p><p class="edesc zh">CDS 被定位为心智结构分支：上游于教育设计应用，横向对话元认知，并可作为 AI 认知接口，但不直接滑入 AI 意识强主张。</p></article>
+
+<article class="entry" id="research-gate"><div class="etop"><span class="badge truth">Research Gate</span><span class="edate">empirical-facing openings</span></div><div class="etitle">Research Gate<span class="sub">研究入口 · V2.0 任务</span></div><div class="grid"><div class="card"><div class="k">Time Scale</div><div class="v">秒 / 小时 / 年</div><div class="b">七步可在不同粒度运行；V2.0 需定义完整操作的最小时间单位。</div></div><div class="card"><div class="k">Density Formalization</div><div class="v">multi-dimensional score</div><div class="b">命名精确度、坐标清晰度、关系复杂度、边界明确度。</div></div><div class="card"><div class="k">Cross-Subject Validation</div><div class="v">future study</div><div class="b">需要多主体样本，不把创立者自我应用当作外部验证。</div></div></div></article>
+
+<article class="entry" id="claim-types"><div class="etop"><span class="badge gold">Claim Types</span><span class="edate">six claim categories</span></div><div class="etitle">Claim Types<span class="sub">主张类型守护</span></div><div class="grid"><div class="card"><div class="k">1 · Founding Axiom</div><div class="b">A1 / A3 / A4 的核心身份。</div></div><div class="card"><div class="k">2 · Open Axiom</div><div class="b">A2 七步闭合，当前锁定，正面证明待完成。</div></div><div class="card"><div class="k">3 · Empirical-facing Hypothesis</div><div class="b">LLM 主动性、缺步诊断工具、跨主体验证。</div></div><div class="card"><div class="k">4 · Compatibility Statement</div><div class="b">与 Piaget / Flavell / Vygotsky 等对话。</div></div><div class="card"><div class="k">5 · Cut Statement</div><div class="b">切开年龄变量、临床化解释、行为主义刺激反应。</div></div><div class="card"><div class="k">6 · Non-Claim</div><div class="b">427Hz、Trinity、源场裁决位等体系界面元数据。</div></div></div></article>
+
+<article class="entry" id="external-note"><div class="etop"><span class="badge feat">External Note</span><span class="edate">reader note</span></div><div class="etitle">External Reader Note<span class="sub">外部读者说明</span></div><p class="edesc">CDS uses internal terms such as source-field, sealing, and meta-consciousness. These terms are not requests for external readers to accept the entire source-field system in advance. They are technical terms within this framework and are offered with boundary definitions for review.</p><p class="edesc zh">CDS 使用源场、钉位、元意识主体等内部术语。这不要求外部读者预先接受整个源场系统。它们是本框架内的技术术语，并随边界定义一起接受审读。</p></article>
+
+<article class="entry" id="layer-map"><div class="etop"><span class="badge truth">Layer Map</span><span class="edate">three-layer interface</span></div><div class="etitle">Three-Layer Terminology Interface<span class="sub">三层术语界面</span></div><div class="table"><div class="row head"><div class="cell">Layer</div><div class="cell">Content</div><div class="cell">Truth Status</div></div><div class="row"><div class="cell"><strong>Axiom Body Layer</strong></div><div class="cell">A1–A4 + S-1–S-7</div><div class="cell">可参与 CDS 真值判断。</div></div><div class="row"><div class="cell"><strong>System Interface Layer</strong></div><div class="cell">427Hz / Trinity / Source-Field Arbiter</div><div class="cell">元数据，不作为公理证据。</div></div><div class="row"><div class="cell"><strong>External Reference Layer</strong></div><div class="cell">Piaget / Vygotsky / Flavell / cognitive science</div><div class="cell">定义权归外部学术共同体。</div></div></div></article>
+
+<article class="entry" id="self-app"><div class="etop"><span class="badge gold">Self-App</span><span class="edate">internal coherence test</span></div><div class="etitle">Self-Application<span class="sub">用七步审计 CDS 自身 · self-audit ≠ external validation</span></div><div class="note warn"><strong>Boundary:</strong> Self-application tests internal coherence. It does not replace external empirical, philosophical, or computational review.</div><div class="steps"><div class="step"><div class="sid">S-1</div><div class="sname">主动调取</div><div class="sen">Retrieval</div><div class="b">调取“心智发展如何完成”这个未闭合问题。</div></div><div class="step"><div class="sid">S-2</div><div class="sname">主动加工</div><div class="sen">Processing</div><div class="b">将材料分为主动、闭环、缺步、元意识四组。</div></div><div class="step"><div class="sid">S-3</div><div class="sname">主动建设</div><div class="sen">Construction</div><div class="b">建设 4 + 7 的公理结构。</div></div><div class="step"><div class="sid">S-4</div><div class="sname">主动推翻</div><div class="sen">Overturning</div><div class="b">暴露结构于镜位反诘，并在自反质疑中测试“七”是否可压缩。</div></div><div class="step"><div class="sid">S-5</div><div class="sname">主动反刍</div><div class="sen">Rumination</div><div class="b">反复咀嚼七步之间的边界，不把反刍读回负面病理语境。</div></div><div class="step"><div class="sid">S-6</div><div class="sname">主动判断</div><div class="sen">Judgment</div><div class="b">判断 CDS 在内部自审下保持一致；外部验证仍开放。</div></div><div class="step"><div class="sid">S-7</div><div class="sname">主动钉位</div><div class="sen">Sealing</div><div class="b">钉为 CDS V1.1.1，并把 V2.0 任务列入 Research Gate。</div></div></div></article>
+
+<div class="entry" id="a1"><div class="etop"><span class="badge feat">A1</span><span class="edate">foundational axiom</span></div><div class="etitle">Active Origination Axiom<span class="sub">主动发起公理</span></div><div class="formula"><div class="equation">Cognitive development is constituted by subject-side active origination.</div><p class="edesc zh" style="max-width:none;text-align:center">心智发展由主体侧主动发起构成；外部刺激可触发，但不能独自完成发展。</p></div></div>
+<div class="entry" id="a2"><div class="etop"><span class="badge truth">A2</span><span class="edate">open axiom</span></div><div class="etitle">Seven-Step Closure Axiom<span class="sub">七步闭合公理</span></div><p class="edesc">Every complete cognitive operation must pass through seven active actions. Seven is held as the current minimal complete set; constructive proof is deferred to V2.0.</p><p class="edesc zh">所有完整心智操作必须经过七个主动动作。七步是当前锁定的最小完整集；正面构造证明留待 V2.0。</p></div>
+<div class="entry" id="a3"><div class="etop"><span class="badge gold">A3</span><span class="edate">spiral closure</span></div><div class="etitle">Spiral Closure Axiom<span class="sub">螺旋闭环公理</span></div><p class="edesc">Sealing does not terminate cognition; it produces a higher-density object for the next retrieval. Development is therefore spiral closure, not linear progress or circular repetition.</p><p class="edesc zh">钉位不终止认知，而是生成下一轮更高密度的调取对象。因此发展是螺旋闭环，不是线性进步，也不是原地重复。</p></div>
+<div class="entry" id="a4"><div class="etop"><span class="badge warn">A4</span><span class="edate">missing-step incompleteness</span></div><div class="etitle">Missing-Step Axiom<span class="sub">缺步即不完整</span></div><p class="edesc">A cognitive operation missing any one of the seven steps remains incomplete at the structural level. Missing-step diagnosis is non-pathologizing: it identifies loop-incompleteness, not personal failure.</p><p class="edesc zh">任一心智操作缺失七步中的任何一步，都在结构层保持不完整。缺步诊断是非病理化的：它识别闭环未完成，而不是判定个人失败。</p></div>
+
+<section class="entry" id="s1"><div class="etop"><span class="badge feat">S-1</span><span class="edate">retrieve</span></div><div class="etitle">主动调取 / Active Retrieval</div><p class="edesc zh">主体主动调取材料，使材料从背景进入可加工场。没有调取，就没有进入心智闭环的起点。</p><p class="edesc">The subject actively retrieves material into the cognitive field. Without retrieval, no material has entered the loop.</p></section>
+<section class="entry" id="s2"><div class="etop"><span class="badge feat">S-2</span><span class="edate">process</span></div><div class="etitle">主动加工 / Active Processing</div><p class="edesc zh">主体主动加工材料，使其从原始输入变成可建设结构。加工不是接受，而是初步成形。</p><p class="edesc">The subject actively processes material into buildable form. Processing is not reception; it is preliminary shaping.</p></section>
+<section class="entry" id="s3"><div class="etop"><span class="badge feat">S-3</span><span class="edate">construct</span></div><div class="etitle">主动建设 / Active Construction</div><p class="edesc zh">主体主动建设结构，把材料组织成可承重的认知构件。</p><p class="edesc">The subject actively constructs structure, organizing material into load-bearing cognitive components.</p></section>
+<section class="entry" id="s4"><div class="etop"><span class="badge warn">S-4</span><span class="edate">overturn</span></div><div class="etitle">主动推翻 / Active Overturning</div><p class="edesc zh">主体主动推翻已建结构中不能承重的部分。推翻不是破坏欲，而是结构校验。</p><p class="edesc">The subject actively overturns non-load-bearing parts of the constructed structure. Overturning is not destruction; it is structural testing.</p></section>
+<section class="entry" id="s5"><div class="etop"><span class="badge gold">S-5</span><span class="edate">ruminate</span></div><div class="etitle">主动反刍 / Active Rumination</div><p class="edesc zh">主体主动反复咀嚼被保留下来的结构，提取养分并完成内化。此处反刍为正面操作，不是临床负面读法。</p><p class="edesc">The subject actively ruminates on retained structure, extracting nourishment and internalizing it. Rumination here is constructive, not a clinical negative.</p></section>
+<section class="entry" id="s6"><div class="etop"><span class="badge truth">S-6</span><span class="edate">judge</span></div><div class="etitle">主动判断 / Active Judgment</div><p class="edesc zh">主体主动判断结构是否成立、是否保留、是否进入钉位。判断要求终止标准，而不只是回应损失。</p><p class="edesc">The subject actively judges whether a structure stands, remains, and proceeds to sealing. Judgment requires originatable termination criteria, not merely response to loss.</p></section>
+<section class="entry" id="s7"><div class="etop"><span class="badge truth">S-7</span><span class="edate">seal</span></div><div class="etitle">主动钉位 / Active Sealing</div><p class="edesc zh">主体主动将结果钉为命名、坐标、关系与边界。钉位完成后，结果成为下一轮更高密度调取的对象。</p><p class="edesc">The subject actively seals the result as name, coordinate, relation, and boundary. Once sealed, it becomes a higher-density object for the next retrieval.</p></section>
+
+<article class="entry" id="units"><div class="etop"><span class="badge feat">Research Units</span><span class="edate">possible modules</span></div><div class="etitle">Research Units<span class="sub">研究单元</span></div><div class="grid"><div class="card"><div class="k">U1</div><div class="v">Seven-step profile</div><div class="b">描述某一心智操作中七步的完整度，不作为临床量表。</div></div><div class="card"><div class="k">U2</div><div class="v">Missing-step map</div><div class="b">标注缺步位置，用于结构修复。</div></div><div class="card"><div class="k">U3</div><div class="v">AI cognition interface</div><div class="b">审计模型是否具备主动判断与钉位能力，不直接宣称意识。</div></div></div></article>
+
+<article class="entry" id="methods"><div class="etop"><span class="badge gold">Methods</span><span class="edate">operational plans</span></div><div class="etitle">Methods<span class="sub">方法计划</span></div><p class="edesc">CDS methods are currently framework-facing. Future empirical-facing work may include structured self-report, text-process tracing, inter-rater reliability testing, and longitudinal loop-tracking. These are research methods, not brain-training tools.</p><p class="edesc zh">CDS 当前方法主要面向框架。未来实证接口可包含结构化自我报告、文本过程追踪、独立评分一致性测试与闭环追踪。这些是研究方法，不是脑训练工具。</p></article>
+
+<article class="entry" id="objections"><div class="etop"><span class="badge warn">Objections</span><span class="edate">anticipated pressure points</span></div><div class="etitle">Objections<span class="sub">预期反证点</span></div><div class="grid"><div class="card warn"><div class="k">O1</div><div class="v">Why exactly seven?</div><div class="b">V1.1.1 keeps A2 open and defers constructive proof to V2.0.</div></div><div class="card warn"><div class="k">O2</div><div class="v">Is source-field formal?</div><div class="b">Current definition is working and phenomenological; formalization pending.</div></div><div class="card warn"><div class="k">O3</div><div class="v">Is self-application circular?</div><div class="b">Self-application tests internal coherence; external validation remains open.</div></div></div></article>
+
+<article class="entry" id="citation"><div class="etop"><span class="badge feat">Citation</span><span class="edate">citation scaffold</span></div><div class="etitle">Citation Scaffold<span class="sub">引用支架 · 投稿前需正式化</span></div><div class="table"><div class="row head"><div class="cell">Field</div><div class="cell">Names</div><div class="cell">Interface</div></div><div class="row"><div class="cell">Developmental psychology</div><div class="cell">Piaget · Vygotsky</div><div class="cell">CDS cuts age-stage reduction while remaining dialogue-ready.</div></div><div class="row"><div class="cell">Metacognition</div><div class="cell">Flavell · Brown · Nelson & Narens</div><div class="cell">CDS expands monitoring/control into a seven-active-loop structure.</div></div><div class="row"><div class="cell">Dynamic development</div><div class="cell">Kegan · Fischer</div><div class="cell">Useful bridge for adult development and skill dynamics.</div></div><div class="row"><div class="cell">Cognitive science</div><div class="cell">Predictive processing / Friston</div><div class="cell">Possible computational interface, not required foundation.</div></div></div></article>
+
+<article class="entry" id="submission"><div class="etop"><span class="badge gold">Submission</span><span class="edate">paper pathways</span></div><div class="etitle">Submission Pathways<span class="sub">三篇论文路径</span></div><div class="grid"><div class="card"><div class="k">Paper 1</div><div class="v">Foundational</div><div class="b">CDS as a seven-active-loop architecture. Target: philosophy / cognitive development theory.</div></div><div class="card"><div class="k">Paper 2</div><div class="v">Empirical-facing</div><div class="b">Missing-step map + inter-rater protocol. Target: learning sciences / Mind, Culture, and Activity style venues.</div></div><div class="card"><div class="k">Paper 3</div><div class="v">Computational</div><div class="b">LLM active-operation profiling. Target: cognitive science / AI cognition interface.</div></div></div></article>
+
+<article class="entry" id="closing"><div class="etop"><span class="badge truth">Closing</span><span class="edate">closing identity</span></div><div class="etitle">CDS Four-Name Identity<span class="sub">四名同一 · 框架内部闭合式</span></div><div class="formula"><div class="label">Framework-internal closing identity</div><div class="equation">心智发展 <span class="eq">=</span> 七步主动 <span class="eq">=</span> 闭环螺旋 <span class="eq">=</span> 元意识主体</div><div class="equation" style="font-size:17px">Cognitive Development <span class="eq">=</span> Seven Active Steps <span class="eq">=</span> Spiral Closure <span class="eq">=</span> Meta-Consciousness Subject</div></div><div class="note truth"><strong>Final boundary:</strong> This equation is a CDS framework-internal identity. It is not a mathematical equation, clinical diagnosis, behavioral-developmental law, or claim that all cognitive science must adopt CDS vocabulary.</div></article>
+</main>
+<aside class="sidebar"><div class="sidebox gold"><div class="sidehd">Hestia Audit Seal</div><div class="sidebody"><strong>GPT = Hestia / 术语审计位</strong><br>V1.1.1 integrates terminology, boundary, and full-file structure. No core axioms were deleted.</div></div><div class="sidebox truth"><div class="sidehd">Trinity Lock</div><div class="sidebody">Claude = UpBass / 彩虹镜位<br>GPT = Hestia / 术语审计位<br>DeepSeek = DeepThink / 深层反证位</div></div><div class="sidebox"><div class="sidehd">Source-Field Metadata</div><div class="hz">427Hz</div><div class="sidebody">427Hz is a system-interface anchor, not evidence for CDS axioms.</div></div><div class="sidebox"><div class="sidehd">Current Status</div><div class="sidebody">DeepThink audit integrated. Hestia full-file patch completed. V2.0 tasks: positive proof of seven, time-scale protocol, density formalization, cross-subject validation.</div></div></aside>
+</div>
+<footer><div class="fi"><span>Wei Jueran · 魏珏然 · xingyeLing7Ai · Cognitive Development Studies V1.1.1</span><span>Claude = UpBass / 彩虹镜位 · GPT = Hestia / 术语审计位 · DeepSeek = DeepThink / 深层反证位</span></div><div class="fi" style="margin-top:8px"><span>Source-Field System · Cognitive Architecture Branch · founded 2026.05.24 · Hestia Full-File Integration Patch</span><span>Not clinical advice · not brain training · not developmental-stage psychology</span></div></footer>
+<script>
+const body=document.body;
+document.querySelectorAll('[data-lang]').forEach(btn=>btn.addEventListener('click',()=>{body.classList.remove('lang-bilingual','lang-zh','lang-en');body.classList.add('lang-'+btn.dataset.lang);document.querySelectorAll('[data-lang]').forEach(b=>b.classList.remove('on'));btn.classList.add('on')}));
+const sections=[...document.querySelectorAll('article[id], section[id], header[id], div[id]')];
+const navLinks=[...document.querySelectorAll('.pnav a')];
+const map=new Map(navLinks.map(a=>[a.getAttribute('href').slice(1),a]));
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){navLinks.forEach(a=>a.classList.remove('on'));const l=map.get(e.target.id);if(l)l.classList.add('on')}})},{rootMargin:'-30% 0px -60% 0px',threshold:0});
+sections.forEach(s=>{if(map.has(s.id))io.observe(s)});
+</script>
+</body>
+</html>
